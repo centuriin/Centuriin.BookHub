@@ -1,4 +1,4 @@
-namespace API;
+namespace Centuriin.BookHub.API;
 
 public class WeatherForecast
 {
